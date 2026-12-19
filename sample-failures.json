@@ -1,0 +1,79 @@
+[
+  {
+    "transactionRef": "txn_1001", "merchantId": "m_42", "userId": "u_7", "amount": 1499.00, "currency": "INR",
+    "paymentMethod": "UPI", "gateway": "RAZORPAY", "errorCode": "GATEWAY_TIMEOUT",
+    "errorMessage": "Issuer bank did not respond within 30000 ms",
+    "gatewayResponse": "{\"error\":{\"code\":\"GATEWAY_TIMEOUT\",\"reason\":\"issuer_timeout\"}}",
+    "retryCount": 2, "failedAt": "2026-11-21T10:15:00Z"
+  },
+  {
+    "transactionRef": "txn_1002", "merchantId": "m_17", "userId": "u_12", "amount": 320.00, "currency": "INR",
+    "paymentMethod": "UPI", "gateway": "RAZORPAY", "errorCode": "GATEWAY_TIMEOUT",
+    "errorMessage": "Issuer bank did not respond within 45000 ms",
+    "gatewayResponse": "{\"error\":{\"code\":\"GATEWAY_TIMEOUT\",\"reason\":\"issuer_timeout\"}}",
+    "retryCount": 1, "failedAt": "2026-11-21T10:17:00Z"
+  },
+  {
+    "transactionRef": "txn_1003", "merchantId": "m_42", "userId": "u_31", "amount": 2750.00, "currency": "INR",
+    "paymentMethod": "UPI", "gateway": "RAZORPAY", "errorCode": "GATEWAY_TIMEOUT",
+    "errorMessage": "Issuer bank did not respond within 30000 ms",
+    "gatewayResponse": "{\"error\":{\"code\":\"GATEWAY_TIMEOUT\",\"reason\":\"issuer_timeout\"}}",
+    "retryCount": 3, "failedAt": "2026-11-21T10:21:00Z"
+  },
+  {
+    "transactionRef": "txn_1004", "merchantId": "m_08", "userId": "u_55", "amount": 899.00, "currency": "INR",
+    "paymentMethod": "UPI", "gateway": "PAYU", "errorCode": "ISSUER_UNAVAILABLE",
+    "errorMessage": "Issuer system unavailable, please try again later",
+    "gatewayResponse": "{\"status\":\"failed\",\"field9\":\"Issuer system unavailable\"}",
+    "retryCount": 1, "failedAt": "2026-11-21T10:24:00Z"
+  },
+  {
+    "transactionRef": "txn_1005", "merchantId": "m_08", "userId": "u_56", "amount": 1200.00, "currency": "INR",
+    "paymentMethod": "UPI", "gateway": "PAYU", "errorCode": "ISSUER_UNAVAILABLE",
+    "errorMessage": "Issuer system unavailable, please try again later",
+    "gatewayResponse": "{\"status\":\"failed\",\"field9\":\"Issuer system unavailable\"}",
+    "retryCount": 2, "failedAt": "2026-11-21T10:26:00Z"
+  },
+  {
+    "transactionRef": "txn_1006", "merchantId": "m_23", "userId": "u_61", "amount": 4999.00, "currency": "INR",
+    "paymentMethod": "CARD", "gateway": "RAZORPAY", "errorCode": "INSUFFICIENT_FUNDS",
+    "errorMessage": "Payment declined: insufficient funds in account",
+    "gatewayResponse": "{\"error\":{\"code\":\"BAD_REQUEST_ERROR\",\"reason\":\"insufficient_funds\"}}",
+    "retryCount": 0, "failedAt": "2026-11-21T11:02:00Z"
+  },
+  {
+    "transactionRef": "txn_1007", "merchantId": "m_23", "userId": "u_62", "amount": 1850.00, "currency": "INR",
+    "paymentMethod": "CARD", "gateway": "RAZORPAY", "errorCode": "INSUFFICIENT_FUNDS",
+    "errorMessage": "Payment declined: insufficient funds in account",
+    "gatewayResponse": "{\"error\":{\"code\":\"BAD_REQUEST_ERROR\",\"reason\":\"insufficient_funds\"}}",
+    "retryCount": 1, "failedAt": "2026-11-21T11:05:00Z"
+  },
+  {
+    "transactionRef": "txn_1008", "merchantId": "m_31", "userId": "u_70", "amount": 650.00, "currency": "INR",
+    "paymentMethod": "CARD", "gateway": "RAZORPAY", "errorCode": "INSUFFICIENT_FUNDS",
+    "errorMessage": "Payment declined: insufficient funds in account",
+    "gatewayResponse": "{\"error\":{\"code\":\"BAD_REQUEST_ERROR\",\"reason\":\"insufficient_funds\"}}",
+    "retryCount": 0, "failedAt": "2026-11-21T11:09:00Z"
+  },
+  {
+    "transactionRef": "txn_1009", "merchantId": "m_42", "userId": "u_81", "amount": 3200.00, "currency": "INR",
+    "paymentMethod": "CARD", "gateway": "RAZORPAY", "errorCode": "AUTH_3DS_FAILED",
+    "errorMessage": "3DS authentication failed: OTP not entered within 300 seconds",
+    "gatewayResponse": "{\"error\":{\"code\":\"BAD_REQUEST_ERROR\",\"reason\":\"authentication_failed\"}}",
+    "retryCount": 0, "failedAt": "2026-11-21T11:30:00Z"
+  },
+  {
+    "transactionRef": "txn_1010", "merchantId": "m_42", "userId": "u_82", "amount": 780.00, "currency": "INR",
+    "paymentMethod": "CARD", "gateway": "RAZORPAY", "errorCode": "AUTH_3DS_FAILED",
+    "errorMessage": "3DS authentication failed: OTP not entered within 180 seconds",
+    "gatewayResponse": "{\"error\":{\"code\":\"BAD_REQUEST_ERROR\",\"reason\":\"authentication_failed\"}}",
+    "retryCount": 1, "failedAt": "2026-11-21T11:34:00Z"
+  },
+  {
+    "transactionRef": "txn_1011", "merchantId": "m_99", "userId": "u_90", "amount": 0.50, "currency": "INR",
+    "paymentMethod": "UPI", "gateway": "RAZORPAY", "errorCode": "BAD_REQUEST_ERROR",
+    "errorMessage": "The amount must be at least INR 1.00",
+    "gatewayResponse": "{\"error\":{\"code\":\"BAD_REQUEST_ERROR\",\"field\":\"amount\"}}",
+    "retryCount": 0, "failedAt": "2026-11-21T12:00:00Z"
+  }
+]
